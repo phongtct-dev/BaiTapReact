@@ -1,0 +1,8 @@
+ hiện tại e hiểu theo dùng forrmik trong function . 
+ tạo 4 file componet 
+ tách <Field>,<ErrorMessega>,<forrmik>,ui
+ 
+ 
+
+ --- phần chưa hoàn thiện là kết hợp TS, Mui , forrmik . bị lỗi ko kết nối đc do ko app ts và đc .
+ --- phần layout,componet...
